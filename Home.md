@@ -6,8 +6,8 @@
 
 # Quiz Finder
 
-Tim: <TG08.4>
+### Tim: <TG08.4>
 
-Magna Creare
+### Magna Creare
 
-Nastavnik: Vlado Sruk
+### Nastavnik: Vlado Sruk
