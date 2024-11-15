@@ -20,6 +20,6 @@
 - Nikolas Jarić (nikolas.jaric@fer.unizg.hr)
 - Ema Skoko (ema.skoko@fer.unizg.hr)
 - Matija Križević (matija.krizevic@fer.unizg.hr)
-- Ante Perić (ante.peric@fer.unizg.hr)
+- Ante Perić (ante.peric2@fer.unizg.hr)
 - Petar Krtalić (petar.krtalic@fer.unizg.hr)
 - Vice Sladoljev (vice.sladoljev@fer.unizg.hr)
