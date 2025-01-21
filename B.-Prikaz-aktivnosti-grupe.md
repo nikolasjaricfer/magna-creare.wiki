@@ -112,17 +112,6 @@
 | Feature mijenjanja lozinke korisnika i dodavanje kviza      |       |        |      |     |            |   |  ✔️  |
 | Push na main branch, deployment te završetak dokumentacije za 1. ciklus |         |       |            |    |      |   | ✔️  |
 
-## Vrijeme međuispita
-| **Aktivnost**                   | **Tjedan 1 MI** | **Tjedan 2 MI** | **Tjedan 3 MI** |
-|--------------------------------|----------------|----------------|----------------|
-|                                |                |                |                |
-|                                |                |                |                |
-|                                |                |                |                |
-|                                |                |                |                |
-|                                |                |                |                |
-|                                |                |                |                |
-|                                |                |                |                |
-|                                |                |                |                |
 
 ## Početak drugog ciklusa
 | **Aktivnost**                   | **Tjedan 8** | **Tjedan 9** | 
