@@ -100,6 +100,7 @@
 
 # Plan rada
 
+## Prvi ciklus
 | **Aktivnost**                   | **Tjedan 1** | **Tjedan 2** | **Tjedan 3** | **Tjedan 4** | **Tjedan 5** |  **Tjedan 6** | **Tjedan 7** |
 |--------------------------------|------------|------------|------------|------------|-------------------|------------|---------------|
 | Upoznavanje tima                |        |     ✔️       |            |            |        |      |    |
@@ -110,6 +111,56 @@
 | Izrada register i login pagea                    |            |            |            |          |               | ✔️  |   |
 | Feature mijenjanja lozinke korisnika i dodavanje kviza      |       |        |      |     |            |   |  ✔️  |
 | Push na main branch, deployment te završetak dokumentacije za 1. ciklus |         |       |            |    |      |   | ✔️  |
+
+## Vrijeme međuispita
+| **Aktivnost**                   | **Tjedan 1 MI** | **Tjedan 2 MI** | **Tjedan 3 MI** |
+|--------------------------------|----------------|----------------|----------------|
+|                                |                |                |                |
+|                                |                |                |                |
+|                                |                |                |                |
+|                                |                |                |                |
+|                                |                |                |                |
+|                                |                |                |                |
+|                                |                |                |                |
+|                                |                |                |                |
+
+## Početak drugog ciklusa
+| **Aktivnost**                   | **Tjedan 8** | **Tjedan 9** | 
+|--------------------------------|----------------|----------------|
+|                                |                |                |                
+|                                |                |                |                
+|                                |                |                |                
+|                                |                |                |                
+|                                |                |                |                
+|                                |                |                |                
+|                                |                |                |                
+|                                |                |                |                
+
+## Zimski praznici
+| **Aktivnost**                   | **Praznici tjedan 1** | **Praznici tjedan 2** | 
+|--------------------------------|----------------|----------------|
+|                                |                |                |                
+|                                |                |                |                
+|                                |                |                |                
+|                                |                |                |                
+|                                |                |                |                
+|                                |                |                |                
+|                                |                |                |                
+|                                |                |                |                
+
+## Nastavak drugog ciklusa
+| **Aktivnost**                   | **Tjedan 10** | **Tjedan 11** | **Tjedan 12** | **Tjedan 13** |
+|--------------------------------|--------------|--------------|--------------|--------------|
+|                                |              |              |              |              |
+|                                |              |              |              |              |
+|                                |              |              |              |              |
+|                                |              |              |              |              |
+|                                |              |              |              |              |
+|                                |              |              |              |              |
+|                                |              |              |              |              |
+|                                |              |              |              |              |
+
+
 
 **Legenda**:  
 - ✔️ označava ispunjen zadatak<br>
