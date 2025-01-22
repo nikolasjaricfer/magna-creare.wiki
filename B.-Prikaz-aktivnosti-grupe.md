@@ -98,6 +98,180 @@
 
 
 
+
+
+
+**13. sastanak**  
+- **Datum**: 20. studenog 2024.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Dodavanje Guest uloge.
+  - Dodavanje mogućnosti brisanja kvizova i recenzija za admina.  
+  - Implementacija funkcije dodavanja recenzija.  
+
+
+**14. sastanak**  
+- **Datum**: 29. studenog 2024.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Implementacija "Moje arhive" za prikaz prošlih prijava na kvizove.  
+  - Dodavanje mogućnosti admina za brisanje korisnika.  
+  - Početak implementacije funkcionalnosti prijavljivanja na kviz.  
+
+
+
+**15. sastanak**  
+- **Datum**: 9. prosinca 2024.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Dovršavanje funkcionalnosti prijavljivanja na kviz.  
+  - Razrada pretraživanja ("Search") unutar aplikacije.  
+  - Početna implementacija osnovnih filtera.  
+
+
+
+**16. sastanak**  
+- **Datum**: 11. prosinca 2024.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Proširivanje filtera za pretraživanje kvizova.  
+  - Dodavanje prikaza informacija o quizmakerima.  
+  - Priprema za proširenje funkcionalnosti s lokacijama i mapama.  
+
+
+
+**17. sastanak**  
+- **Datum**: 18. prosinca 2024.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Proširivanje funkcionalnosti lokacija za povezivanje s Google Maps API-jem.  
+  - Integracija funkcionalnosti za računanje udaljenosti od kviza.  
+  - Testiranje funkcionalnosti vezanih uz lokacije.  
+
+
+
+**18. sastanak**  
+- **Datum**: 27. prosinca 2024.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Pisanje i izvršavanje ispitnih slučajeva za osnovne funkcionalnosti.  
+  - Debugging i ispravljanje grešaka u integraciji lokacija.  
+  - Početak pripreme projektne dokumentacije.  
+
+
+
+**19. sastanak**  
+- **Datum**: 3. siječnja 2025.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Provedba osnovnih "Admin mogućnosti".  
+  - Dokumentiranje ispitnih slučajeva i dijagrama.  
+  - Završna testiranja Google Maps funkcionalnosti.  
+  - Rad na dizajnu prezentacije za projekt.  
+
+
+
+**20. sastanak**  
+- **Datum**: 6. siječnja 2025.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Dovršavanje projektne dokumentacije.  
+  - Finalizacija prezentacije.  
+  - Priprema za prezentaciju aplikacije.  
+
+
+
+**21. sastanak**  
+- **Datum**: 8. siječnja 2025.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Proširenje filtera za pretraživanje prema quizmakerima i lokacijama.  
+  - Testiranje svih funkcionalnosti aplikacije.  
+  - Završna priprema za deploy.  
+
+
+
+**22. sastanak**  
+- **Datum**: 10. siječnja 2025.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Završna provjera administracijskih funkcionalnosti.  
+  - Optimizacija pretraživanja i filtera.  
+  - Završno testiranje prijavljivanja na kviz.  
+
+
+
+**23. sastanak**  
+- **Datum**: 11. siječnja 2025.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Debugging funkcionalnosti vezanih za udaljenost i mape.  
+  - Provjera svih korisničkih rola (guest, admin).  
+  - Dokumentiranje svih bugova i rješenja.  
+
+
+
+**24. sastanak**  
+- **Datum**: 14. siječnja 2025.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Detaljno testiranje funkcionalnosti admin panela.  
+  - Završna testiranja korisničkog sučelja.  
+  - Priprema za finalni deploy na Render.  
+
+
+
+**25. sastanak**  
+- **Datum**: 15. siječnja 2025.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Prva provjera aplikacije na javnom poslužitelju.  
+  - Prikupljanje povratnih informacija od tima.  
+
+
+
+**26. sastanak**  
+- **Datum**: 17. siječnja 2025.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Rješavanje prijavljenih problema nakon prvog deploya.  
+  - Finalna provjera rada aplikacije na produkciji.  
+  - Priprema za prezentaciju aplikacije vanjskim korisnicima.  
+
+
+
+**27. sastanak**  
+- **Datum**: 21. siječnja 2025.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Zadnja provjera svih funkcionalnosti.  
+  - Optimizacija performansi aplikacije na poslužitelju.  
+  - Završna priprema prezentacijskih materijala.  
+
+
+
+**28. sastanak**  
+- **Datum**: 22. siječnja 2025.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Testiranje opterećenja aplikacije.  
+  - Analiza logova nakon testiranja na produkciji.  
+  - Dovršavanje zadnjih detalja za korisničko sučelje.  
+
+
+
+**29. sastanak**  
+- **Datum**: 25. siječnja 2025.  
+- **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
+- **Tema sastanka**:  
+  - Evaluacija projekta i tima.  
+  - Deploy aplikacije na Render.  
+  - Završna revizija dokumentacije.  
+  - Prezentacija finalnog proizvoda unutar tima.  
+
+
+
+
 # Plan rada
 
 ## Prvi ciklus
@@ -112,43 +286,36 @@
 | Feature mijenjanja lozinke korisnika i dodavanje kviza      |       |        |      |     |            |   |  ✔️  |
 | Push na main branch, deployment te završetak dokumentacije za 1. ciklus |         |       |            |    |      |   | ✔️  |
 
-
 ## Početak drugog ciklusa
-| **Aktivnost**                   | **Tjedan 8** | **Tjedan 9** | 
-|--------------------------------|----------------|----------------|
-|                                |                |                |                
-|                                |                |                |                
-|                                |                |                |                
-|                                |                |                |                
-|                                |                |                |                
-|                                |                |                |                
-|                                |                |                |                
-|                                |                |                |                
+
+| **Aktivnost**                                      | **Tjedan 8** | **Tjedan 9** |  
+|---------------------------------------------------|--------------|--------------|  
+| Početak implementacije "guest user" funkcionalnosti |      ✔️       |              |  
+| Integracija Google Maps API-ja                   |              |      ✔️       |  
+| Izrada "Contact Page"                             |      ✔️       |              |  
+| Osnovna implementacija administracijskih funkcija |              |      ✔️       |  
+| Testiranje implementiranih funkcionalnosti        |              |      ✔️       |  
 
 ## Zimski praznici
-| **Aktivnost**                   | **Praznici tjedan 1** | **Praznici tjedan 2** | 
-|--------------------------------|----------------|----------------|
-|                                |                |                |                
-|                                |                |                |                
-|                                |                |                |                
-|                                |                |                |                
-|                                |                |                |                
-|                                |                |                |                
-|                                |                |                |                
-|                                |                |                |                
+
+| **Aktivnost**                                      | **Praznici tjedan 1** | **Praznici tjedan 2** |  
+|---------------------------------------------------|-----------------------|-----------------------|  
+| Planiranje naprednih funkcionalnosti              |           ✔️          |                       |  
+| Priprema za implementaciju filtera i pretrage     |                       |           ✔️          |  
+| Revizija dosadašnjih funkcionalnosti              |           ✔️          |                       |  
+| Detaljna dokumentacija                            |                       |           ✔️          |  
 
 ## Nastavak drugog ciklusa
-| **Aktivnost**                   | **Tjedan 10** | **Tjedan 11** | **Tjedan 12** | **Tjedan 13** |
-|--------------------------------|--------------|--------------|--------------|--------------|
-|                                |              |              |              |              |
-|                                |              |              |              |              |
-|                                |              |              |              |              |
-|                                |              |              |              |              |
-|                                |              |              |              |              |
-|                                |              |              |              |              |
-|                                |              |              |              |              |
-|                                |              |              |              |              |
 
+| **Aktivnost**                                      | **Tjedan 10** | **Tjedan 11** | **Tjedan 12** | **Tjedan 13** |  
+|---------------------------------------------------|--------------|--------------|--------------|--------------|  
+| Dodavanje naprednih filtera                       |      ✔️       |              |              |              |  
+| Funkcionalnost prijave na kviz                    |              |      ✔️       |              |              |  
+| Implementacija "Admin" opcija za upravljanje kvizovima |              |              |      ✔️       |              |  
+| Dodavanje mogućnosti brisanja recenzija           |              |              |       ✔️       |             |  
+| Završetak projektne dokumentacije                 |              |              |      ✔️        |             |  
+| Testiranje aplikacije i rješavanje bugova         |              |              |      ✔️       |              |  
+| Izrada prezentacije                               |              |              |              |       ✔️       |  
 
 
 **Legenda**:  
