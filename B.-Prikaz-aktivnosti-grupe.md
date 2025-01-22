@@ -336,19 +336,19 @@
 | Arhitektura i dizajn sustava   | Dokumentacija i dizajn  | Markdown i Figma | Izrada dizajna web aplikacije i opis arhitekture  | Ema Skoko | 5h                  |
 | Baza podataka                  | Dokumentacija i baza podataka  | Markdown i Astah | Osmišljena struktura baze podataka i nacrtana | Ante Perić | 2h                  |
 | Dijagram razreda               |   Dokumentacija         |  Astah            | Crtanje dijagrama razreda               | Matija Križević     |  3h                |
-| Dijagram stanja                |                        |                      |                                           |                  |                  |
-| Dijagram aktivnosti            |                       |                         |                                           |                  |                  |
-| Dijagram komponenti            |                       |                         |                                           |                  |                  |
-| Korištene tehnologije i alati  |                       |                         |                                           |                  |                  |
-| Ispitivanje programskog rješenja|                       |                         |                                           |                  |                  |
-| Dijagram razmještaja           |                       |                         |                                           |                  |                  |
-| Upute za puštanje u pogon      |                       |                         |                                           |                  |                  |
+| Dijagram stanja                |    Dokumentacija   |    Astah               |        Crtanje dijagrama stanja    |    Matija Križević    |    2h             |
+| Dijagram aktivnosti            |    Dokumentacija   |          Astah     |            Crtanje dijagrama aktivnosti         |     Matija Križević | 1,5h                 |
+| Dijagram komponenti            |     Dokumentacija   |        Astah       |        Crtanje dijagrama komponenti   |    Matija Križević   | 3h           |
+| Korištene tehnologije i alati  |    Dokumentacija   |     Markdown        |   Zapisivanje korištenih tehnologija i alata |  Matija Križević  | 0,5h           |
+| Ispitivanje programskog rješenja|   Dokumentacija  |      Selenium     |    Rađenje automatsih skripti           | Matija Križević   | 10h             |
+| Dijagram razmještaja           |  Dokumentacija  |      Astah      |        Crtanje dijagrama razmještaja         |  Matija Križević  |    2h              |
+| Upute za puštanje u pogon      |  Dokumentacija  |      Markdown         |          Pisanje uputa za puštanje u pogon      |   Matija Križević  | 1h                 |
 | Dnevnik sastajanja             |     Dokumentacija      |  Markdown              |  Bilježenje događaje svakog sastanka    | Nikolas Jarić     | 5h                 |
-| Zaključak i budući rad         |                       |                         |                                           |                  |                  |
+| Zaključak i budući rad         |    Dokumentacija    |    Markdown  |          Zapis zaključka i budućeg rada             |   Matija Križević  | 0,5h             |
 | Popis literature               |     Dokumentacija     |  Markdown               |  Bilježenje korištene literature       |  Nikolas Jarić    | 0,5h                 |
 | Izrada baze podataka           |    Baza podataka      |  PostgreSQL         | Izrada baze podataka u Supabase servisu    | Nikolas Jarić      | 0,5h                 |
 | Spajanje s bazom podataka      | Backend i baza podataka | Python Django      | Spajanje backenda s bazom podataka    |  Ante Perić         |  3h                |
-| Izrada prezentacije            |                       |                         |                                           |                  |                  |
+| Izrada prezentacije            |   Dokumentacija  |   Google Slides i MS Powerpoint    |  Izrađivanje prezentcije    |  Matija Križević   | 5h           |
 | Izrada LoginPage            |  Frontend             | React                   | Izrada frontenda Login Page-a     |     Ema Skoko         |  10h                 |
 | Izrada backenda Login-a      |  Backend             |  Python Django         |   Izrada backenda za login        |   Ante Perić           |  7h                |
 | Izrada kontakt stranice      | Frontend             |   React               | Izrada stranice s kontaktima developera   | Matija Križević  |  2h                 |
@@ -359,7 +359,23 @@
 | Funkcionalnost dodavanja kvizova | Backend | Python Django | Dodano dodavanje kvizova u bazu sa svim atributima | Ante Perić                  |   4h      |
 | Dodavanje kvizova  |  Frontend                     |     React                    |  Forms sučelje za dodavanja kviza        |  Petar Krtalić | 5h                  |
 | Deployanje aplikacije  | Svi slojevi                |  Render docs          |  Deployanje aplikacije                         |  Nikolas Jarić      | 2h                 |
-
+| Početak implementacije "guest user"    | Backend               | Django                  | Implementacija osnovne funkcionalnosti za goste     | Nikolas Jarić     | 8h               |
+| Integracija Google Maps API-ja          | Frontend              | React                   | Ugrađen Google Maps API u aplikaciju                | Ema Skoko         | 6h               |
+Osnovna implementacija administracijskih funkcija | Backend     | Django                  | Kreirane osnovne admin funkcionalnosti              | Petar Krtalić     | 7h               |
+| Testiranje implementiranih funkcionalnosti | Testiranje           | Selenium                | Testiranje svih novih funkcionalnosti aplikacije    | Vice Sladoljev    | 4h               |
+| Planiranje naprednih funkcionalnosti    | Organizacijski        | /                       | Planiranje novih funkcionalnosti i poboljšanja      | Nikolas Jarić     | 3h               |
+| Priprema za implementaciju filtera i pretrage | Dokumentacija       | Markdown               | Razrada detalja za implementaciju filtera i pretrage | Ante Perić        | 6h               |
+| Revizija dosadašnjih funkcionalnosti    | Testiranje            | Manual                  | Provjera ispravnosti postojećih funkcionalnosti     | Ema Skoko         | 4h               |
+| Dodavanje naprednih filtera             | Backend               | Django                  | Implementirani dodatni filteri za pretragu kvizova  | Petar Krtalić     | 9h               |
+| Funkcionalnost prijave na kviz          | Frontend              | React                   | Kreirana mogućnost prijave korisnika na kvizove     | Matija Križević   | 8h               |
+| Implementacija "Admin" opcija           | Backend               | Django                  | Dodane opcije za administraciju kvizova             | Vice Sladoljev    | 7h               |
+| Dodavanje mogućnosti brisanja recenzija | Backend               | Django                  | Omogućeno brisanje recenzija putem admin panela     | Ema Skoko         | 5h               |
+| Završetak projektne dokumentacije       | Dokumentacija         | Markdown                | Dovršena i pregledana tehnička dokumentacija        | Ante Perić        | 10h              |
+| Testiranje aplikacije i rješavanje bugova | Testiranje           | Selenium, Manual        | Testirani svi dijelovi aplikacije i ispravljeni bugovi | Matija Križević   | 11h              |
+| Izrada prezentacije                     | Dokumentacija         | PowerPoint              | Pripremljena prezentacija za završno izlaganje      | Vice Sladoljev    | 6h               |
+| Filtriranje na frontendu                | Frontend              | React                   | Dodane opcije za filtriranje kvizova na korisničkom sučelju | Ema Skoko         | 7h               |
+| Pretraživanje na frontendu              | Frontend              | React                   | Implementirana opcija pretraživanja kvizova         | Ante Perić        | 5h               |
+| Admin panel na frontendu                | Frontend              | React                   | Izrađeno korisničko sučelje za administraciju kvizova | Petar Krtalić     | 9h               |
 
 
 
