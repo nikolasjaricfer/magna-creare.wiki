@@ -10,3 +10,9 @@
 | 0.8  | Stavljen dijagram razreda    | Nikolas Jarić | 6.11.2024.           |
 | 0.9  |  Opiseni korištene tehnologije i alati   | Nikolas Jarić   | 7.11.2024.           |
 | 1.0  |   Napravljen popis literature  |  Nikolas Jarić       |  9.11.2024.          |
+| 1.1  | Popravljeni dijagrami po naputku asistenta   |   Matija Križević   |   12.12.2024.            |
+| 1.2  |    Zapisani sastanci u Wiki      |   Matija Križević     |    21.1.2025.  |
+| 1.3  |                                |                      |                      |
+|      |                                |                      |                      |
+
+
