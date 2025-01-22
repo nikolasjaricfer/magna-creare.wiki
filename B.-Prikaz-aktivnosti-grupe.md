@@ -380,6 +380,8 @@ Osnovna implementacija administracijskih funkcija | Backend     | Django        
 
 
 # Dijagram pregleda promjena
+![Dijagram pregleda promjena](images/commits_graf.png)
+
 
 # Ključni izazovi i rješenja
 <u>**Izazovi**:</u><br>
