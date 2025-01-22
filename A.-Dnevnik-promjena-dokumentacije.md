@@ -12,7 +12,15 @@
 | 1.0  |   Napravljen popis literature  |  Nikolas Jarić       |  9.11.2024.          |
 | 1.1  | Popravljeni dijagrami po naputku asistenta   |   Matija Križević   |   12.12.2024.            |
 | 1.2  |    Zapisani sastanci u Wiki      |   Matija Križević     |    21.1.2025.  |
-| 1.3  |                                |                      |                      |
-|      |                                |                      |                      |
-
+| 1.3  | Dijagram razreda                                | Matija Križević  | 10.1.2025.   |
+| 1.4  | Dijagram stanja                                 | Matija Križević  | 11.1.2025.   |
+| 1.5  | Dijagram aktivnosti                             | Matija Križević  | 12.1.2025.   |
+| 1.6  | Dijagram komponenti                             | Matija Križević  | 13.1.2025.   |
+| 1.7  | Korištene tehnologije i alati                   | Matija Križević  | 14.1.2025.   |
+| 1.8  | Dijagram razmještaja                            | Matija Križević  | 15.1.2025.   |
+| 1.9  | Upute za puštanje u pogon                       | Matija Križević  | 16.1.2025.   |
+| 2.0  | Dnevnik sastajanja                              | Matija Križević  | 17.1.2025.   |
+| 2.1  | Dokumentacija                                   | Matija Križević  | 18.1.2025.   |
+| 2.2  | Zaključak i budući rad                         | Matija Križević  | 19.1.2025.   |
+| 2.3  | Popis literature                                | Matija Križević  | 22.1.2025.   |
 
