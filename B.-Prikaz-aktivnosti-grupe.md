@@ -261,7 +261,7 @@
 
 
 **29. sastanak**  
-- **Datum**: 25. siječnja 2025.  
+- **Datum**: 24. siječnja 2025.  
 - **Prisustvovali**: Nikolas Jarić, Ema Skoko, Ante Perić, Matija Križević, Petar Krtalić, Vice Sladoljev  
 - **Tema sastanka**:  
   - Evaluacija projekta i tima.  
